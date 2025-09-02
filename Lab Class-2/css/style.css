@@ -1,0 +1,42 @@
+body {
+  background-image: url("/Lab\ Class-2/images/img1.jpg");
+  font-family: cursive;
+  text-align: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  
+}
+p {
+  background-color: blueviolet;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  font-size: xx-large;
+  color: blanchedalmond;
+  text-align: justify;
+}
+a:link {
+  color: green;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:visited {
+  color: pink;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+a:hover {
+  color: red;
+  background-color: transparent;
+  text-decoration: underline;
+}
+
+img {
+  width: 70%;
+  height: 100%;
+  border: 3px solid black;
+  /* image-orientation: flip; */
+  /* display: block;
+  margin: auto; */
+  float: left;
+}

@@ -1,0 +1,38 @@
+p::first-line {
+  color: #ff0000;
+  font-variant: small-caps;
+}
+
+p {
+  text-align: center;
+  width: 400px;
+  height: 150px;
+  padding-left: 50px;
+  padding-right: 50px;
+  padding-top: 50px;
+  padding-bottom: 50px;
+  border: #ff0000 solid 2px;
+  margin-top: 100px;
+  margin-bottom: 100px;
+  margin-right: 150px;
+  margin-left: 80px;
+}
+
+ul {
+  list-style-type:none;
+  margin: 0;
+  padding: 0;
+}
+li a {
+  display: block;
+  width: 60px;
+  background-color: palevioletred;
+  color: white;
+}
+
+input[type=text] {
+    width: 600px;
+    padding: 12px 20px;
+    margin: 8px 20px;
+    box-sizing: border-box;
+  }
